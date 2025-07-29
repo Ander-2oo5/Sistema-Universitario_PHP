@@ -1,9 +1,12 @@
 # Sistema de Matrículas Universitarias
 
-**Autor:** Andersson Jaren Flores Ruiz  
+---
+## 🧑‍💻 Desarrollado por Andersson Jaren Flores Ruiz    
 **Curso:** Teoría de los Lenguajes de Programación  
 **Lenguaje:** Python 3.x  
 **Año:** 2025
+
+---
 
 ## 📋 Descripción del Proyecto
 
