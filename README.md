@@ -1,9 +1,9 @@
 # Sistema de Matrículas Universitarias
 
-**Autor:** Sistema de Matrículas Universitarias  
+**Autor:** Andersson Jaren Flores Ruiz  
 **Curso:** Teoría de los Lenguajes de Programación  
 **Lenguaje:** Python 3.x  
-**Año:** 2024
+**Año:** 2025
 
 ## 📋 Descripción del Proyecto
 
@@ -418,7 +418,3 @@ Este proyecto demuestra:
 5. **Resolución de Problemas:** Análisis y diseño de sistema completo
 
 El sistema representa una aplicación real y funcional que podría utilizarse en un entorno universitario, demostrando la aplicación práctica de los conceptos teóricos del curso.
-
----
-
-**Desarrollado con ❤️ para el curso de Teoría de los Lenguajes de Programación**
